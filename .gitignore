@@ -1,0 +1,13 @@
+# Dependencias
+node_modules/
+
+# Compilación
+dist/
+*.tsbuildinfo
+
+# Variables de entorno (CRÍTICO)
+.env
+
+# Docker logs y otros
+npm-debug.log*
+.dockerignore
